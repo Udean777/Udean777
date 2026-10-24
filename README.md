@@ -1,27 +1,23 @@
-<pre>
-<b>sajudin@dev:~$ whoami</b>
+```console
+sajudin@dev:~$ whoami
 Sajudin Ma'ruf
 Software Engineer · Mobile, Web & macOS · Indonesia
-</pre>
 
-<pre>
-<b>sajudin@dev:~$ cat about.txt</b>
+sajudin@dev:~$ cat about.txt
 I build and ship mobile, web and macOS products, from idea to production.
 Currently scaling Vivnio, a wedding invitation platform.
 Also building native macOS apps with Swift, from Harmonotch to V-Dock.
-</pre>
 
-<pre>
-<b>sajudin@dev:~$ ls stack/</b>
+sajudin@dev:~$ ls stack/
 web/      svelte  react  typescript  tailwind
 mobile/   kotlin  flutter  react-native
 desktop/  swift (macOS)
 backend/  go  postgres  redis  supabase  prisma
 tools/    docker  git
 
-<b>sajudin@dev:~$ echo $LEARNING</b>
+sajudin@dev:~$ echo $LEARNING
 kotlin-multiplatform
-</pre>
+```
 
 <pre>
 <b>sajudin@dev:~$ ls projects/</b>
@@ -44,7 +40,7 @@ harmonotch/     notch utility for macOS: prayer awareness &amp; battery monitori
 
 henka-convert/  local-first file converter, runs fully in the browser
                 sveltekit, typescript
-                → <a href="https://henka-convert.vercel.app/">web</a> · <a href="https://github.com/Udean777/henka-convert">code</a>
+                → <a href="https://henka-convert.vercel.app/">download here</a> · <a href="https://github.com/Udean777/henka-convert">code</a>
 
 bareuang/       offline-first personal finance app
                 kotlin, jetpack compose
@@ -52,7 +48,7 @@ bareuang/       offline-first personal finance app
 
 keycoach/       touch-typing coach with spaced repetition
                 sveltekit, typescript, supabase
-                → <a href="https://keycoach.vercel.app/">web</a> · <a href="https://github.com/Udean777/Keycoach">code</a>
+                → <a href="https://keycoach.vercel.app/">download here</a> · <a href="https://github.com/Udean777/Keycoach">code</a>
 
 v-dock/         menu bar utility to manage simulators &amp; emulators
                 swift (macOS)
