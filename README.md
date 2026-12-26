@@ -73,16 +73,19 @@ I’m currently building **Sendrift** and **Vivnio**.
 
 <p align="center">
   <a href="https://github.com/Udean777?tab=overview">
-    <img width="420" alt="Public GitHub stats for Udean777" src="https://github-readme-stats-fast.vercel.app/api?username=Udean777&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight">
+    <img width="480" alt="Public GitHub stats for Udean777" src="https://github-readme-stats-fast.vercel.app/api?username=Udean777&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight">
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Udean777?tab=repositories">
-    <img width="320" alt="Most-used languages across public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Udean777&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight">
+    <img width="480" alt="Most-used languages across public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Udean777&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight">
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Udean777?tab=overview">
-    <img width="600" alt="Total contributions, current streak, and longest streak" src="https://github-readme-stats-fast.vercel.app/api/streak?username=Udean777&amp;theme=tokyonight">
+    <img width="480" alt="Total contributions, current streak, and longest streak" src="https://github-readme-stats-fast.vercel.app/api/streak?username=Udean777&amp;theme=tokyonight">
   </a>
 </p>
 
